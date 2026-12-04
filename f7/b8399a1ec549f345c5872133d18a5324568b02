@@ -1,0 +1,19 @@
+instrumentation/opentelemetry-instrumentation-logging/tests/test_handler.py
+  s_1ceb243750cece::t_fbadc4e1d4989b 7,896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f7b8399a1ec549f345c5872133d18a5324568b02",
+  "prompts": {},
+  "sessions": {
+    "s_1ceb243750cece": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24151-cfcd-7601-802d-0ac1fdd3ec40",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
