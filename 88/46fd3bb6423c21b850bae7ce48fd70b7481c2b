@@ -1,0 +1,23 @@
+instrumentation/opentelemetry-instrumentation-asyncio/tests/test_asyncio_wait.py
+  s_58749a98037d5b::t_35749049cb9067 100-117
+  s_58749a98037d5b::t_60e59e4288c483 91-99
+instrumentation/opentelemetry-instrumentation-asyncio/src/opentelemetry/instrumentation/asyncio/__init__.py
+  s_58749a98037d5b::t_35749049cb9067 79,81,174-178,186,192-198
+  s_58749a98037d5b::t_407ee5de83f130 199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8846fd3bb6423c21b850bae7ce48fd70b7481c2b",
+  "prompts": {},
+  "sessions": {
+    "s_58749a98037d5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24174-3af3-70e2-b85a-82a8efaf5ae9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
