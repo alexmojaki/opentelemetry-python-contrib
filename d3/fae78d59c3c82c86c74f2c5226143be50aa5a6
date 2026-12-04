@@ -1,0 +1,19 @@
+.changelog/5429.fixed
+  s_1ceb243750cece::t_8e0c92b4ea7982 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d3fae78d59c3c82c86c74f2c5226143be50aa5a6",
+  "prompts": {},
+  "sessions": {
+    "s_1ceb243750cece": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24151-cfcd-7601-802d-0ac1fdd3ec40",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
