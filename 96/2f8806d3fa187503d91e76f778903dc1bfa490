@@ -1,0 +1,19 @@
+processor/opentelemetry-processor-baggage/src/opentelemetry/processor/baggage/log_processor.py
+  s_1ceb243750cece::t_fbadc4e1d4989b 5,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "962f8806d3fa187503d91e76f778903dc1bfa490",
+  "prompts": {},
+  "sessions": {
+    "s_1ceb243750cece": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24151-cfcd-7601-802d-0ac1fdd3ec40",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
