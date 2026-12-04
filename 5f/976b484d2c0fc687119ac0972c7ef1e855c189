@@ -1,0 +1,19 @@
+.changelog/5430.fixed
+  s_15a8c824bf588e::t_b49ccf092ff5a2 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5f976b484d2c0fc687119ac0972c7ef1e855c189",
+  "prompts": {},
+  "sessions": {
+    "s_15a8c824bf588e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2415e-e92f-7b11-ab89-2586799e75a7",
+        "model": "unknown"
+      },
+      "human_author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
