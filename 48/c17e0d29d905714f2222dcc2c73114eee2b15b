@@ -1,0 +1,18 @@
+.changelog/5431.fixed
+  h_d9dd17644dded9 1
+instrumentation/opentelemetry-instrumentation-asyncio/src/opentelemetry/instrumentation/asyncio/__init__.py
+  h_d9dd17644dded9 174
+instrumentation/opentelemetry-instrumentation-asyncio/tests/test_asyncio_wait.py
+  h_d9dd17644dded9 5,52-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "48c17e0d29d905714f2222dcc2c73114eee2b15b",
+  "prompts": {},
+  "humans": {
+    "h_d9dd17644dded9": {
+      "author": "Alex Hall <alex.mojaki@gmail.com>"
+    }
+  }
+}
